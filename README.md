@@ -1,2 +1,2 @@
 # aetools
-Personal tools for work projects
+Tools for work projects
